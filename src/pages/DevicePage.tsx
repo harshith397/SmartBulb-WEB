@@ -121,7 +121,7 @@ function AQICard({
   );
 }
 
-function SensorCell({ icon, label, value, unit, color }: {
+function SensorCell({ icon, label, value, unit }: {
   icon: string; label: string; value: string | number; unit: string; color: string;
 }) {
   return (
