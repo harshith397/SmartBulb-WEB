@@ -1,0 +1,63 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg:           #F5F5F7;
+  --surface:      #FFFFFF;
+  --border:       #E5E5EA;
+  --text-primary: #1C1C1E;
+  --text-secondary: #8E8E93;
+  --primary:      #007AFF;
+  --error:        #FF3B30;
+  --green:        #34C759;
+  --yellow:       #FFD60A;
+  --ionizer:      #5E5CE6;
+  --radius-card:  16px;
+  --radius-btn:   12px;
+  --radius-round: 999px;
+  --spacing-s:    8px;
+  --spacing-m:    16px;
+  --spacing-l:    24px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg:             #0D1117;
+    --surface:        #161B22;
+    --border:         #30363D;
+    --text-primary:   #E6EDF3;
+    --text-secondary: #8B949E;
+    --primary:        #58A6FF;
+    --error:          #FF453A;
+  }
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  background: var(--bg);
+  color: var(--text-primary);
+  min-height: 100dvh;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Max width centered layout — feels native on mobile, reasonable on desktop */
+#root {
+  max-width: 480px;
+  margin: 0 auto;
+  min-height: 100dvh;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
